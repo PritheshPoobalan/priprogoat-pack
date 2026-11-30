@@ -56,7 +56,7 @@ jobs:
 
       - name: Run filesystem vulnerability scan (Trivy)
         continue-on-error: true
-        uses: aquasecurity/trivy-action@0.19.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: fs
           scan-ref: '.'
@@ -161,7 +161,7 @@ jobs:
 
       - name: Run Trivy container vulnerability scan
         continue-on-error: true
-        uses: aquasecurity/trivy-action@0.19.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: image
           image-ref: 'computeable-api:local-${{ github.sha }}'
